@@ -399,14 +399,6 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-## 💬 Support
-
-- 📧 **Email:** nalin7parihar@gmail.com
-- 🐛 **Issues:** [GitHub Issues](https://github.com/Nalin7parihar/Foxie/issues)
-- 💡 **Discussions:** [GitHub Discussions](https://github.com/Nalin7parihar/Foxie/discussions)
-
----
-
 <div align="center">
 
 **🦊 Built with ❤️ for Developers Who Code Smarter, Not Harder**
